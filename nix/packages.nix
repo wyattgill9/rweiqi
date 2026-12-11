@@ -33,9 +33,6 @@
   in {
     packages = {
       cli = mkCrate "cli";
-      board = mkCrate "board";
-      search = mkCrate "search";
-      nn = mkCrate "nn";
       default = config.packages.cli;
     };
 

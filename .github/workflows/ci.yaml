@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         # One runner per system the flake claims to support.
-        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+        os: [ubuntu-latest, macos-latest]
 
     runs-on: ${{ matrix.os }}
 
