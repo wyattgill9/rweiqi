@@ -4,7 +4,7 @@ mod board;
 mod game;
 
 use crate::Color::{Black, Empty, White};
-use crate::*;
+use crate::board::*;
 
 /// Rebuild chains, liberties and hash from `color` alone.
 fn rebuild(b: &Board) -> Board {

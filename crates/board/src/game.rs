@@ -65,7 +65,7 @@ impl Game {
             Move::Play(loc) => {
                 let b = &self.board;
                 let c = self.to_move;
-                (loc as usize) < crate::ARR
+                (loc as usize) < crate::board::ARR
                     && b.color(loc) == Color::Empty
                     && !b.is_suicide(loc, c)
                     && !self.seen.contains(&b.hash_after(loc, c))
