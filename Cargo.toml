@@ -22,9 +22,3 @@ name = "rweiqi"
 lto = "fat"
 codegen-units = 1
 panic = "abort"
-
-# board-game (dev-dep oracle) pulls in `chess`, whose build.rs crawls at opt-level 0.
-[profile.dev.build-override]
-opt-level = 3
-[profile.test.build-override]
-opt-level = 3

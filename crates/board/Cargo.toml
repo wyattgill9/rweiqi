@@ -6,6 +6,3 @@ edition.workspace = true
 license.workspace = true
 
 [dependencies]
-
-[dev-dependencies]
-board-game = "0.8.2"
