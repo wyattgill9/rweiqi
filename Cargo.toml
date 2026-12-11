@@ -1,7 +1,7 @@
 [workspace]
 resolver = "3"
-members = ["crates/cli"]
-default-members = ["crates/cli"]
+members = ["crates/*"]
+default-members = ["crates/*"]
 
 [workspace.package]
 version = "0.1.0"
@@ -17,3 +17,8 @@ license = "MIT"
 # crane reads these for the deps-only/clippy/test derivations (no root [package] here).
 [workspace.metadata.crane]
 name = "rweiqi"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
