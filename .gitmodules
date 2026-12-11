@@ -1,0 +1,12 @@
+[submodule "prior-art/kzero"]
+	path = prior-art/kzero
+	url = https://github.com/andreaslam/kzero.git
+	shallow = true
+[submodule "prior-art/iomrascalai"]
+	path = prior-art/iomrascalai
+	url = https://github.com/ujh/iomrascalai.git
+	shallow = true
+[submodule "prior-art/KataGo"]
+	path = prior-art/KataGo
+	url = https://github.com/lightvector/KataGo.git
+	shallow = true
